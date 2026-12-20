@@ -229,10 +229,7 @@ if page == "Dashboard":
     st.subheader("Ready to Get Started?")
     st.write("Start analyzing your government paperwork.")
 
-    if st.button("🚀 Open AI Form Assistant"):
-    st.session_state.navigation = "AI Form Assistant"
-    st.rerun()
-
+    
 # ---------- AI FORM ASSISTANT ----------
 elif page == "AI Form Assistant":
 
